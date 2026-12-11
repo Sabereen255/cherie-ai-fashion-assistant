@@ -31,7 +31,7 @@ The React/TypeScript site sends requests to an Express server. The server prompt
 
 ## Run locally
 
-Use **Node.js 24** and npm. Download or clone this repository, then run:
+[**Download the complete app and Chrome extension**](cherie-source.zip). Extract the ZIP and open the extracted folder in your terminal. Use **Node.js 24** and npm, then run:
 
 ```bash
 npm ci
@@ -49,7 +49,7 @@ Use `npm run lint` to check types and `npm run build` to compile the frontend. T
 ## Load the Chrome extension
 
 1. Open `chrome://extensions` and enable **Developer mode**.
-2. Select **Load unpacked** and choose the repository's [chrome-extension](chrome-extension/) folder, which contains `manifest.json`. You can also download [the packaged extension](public/Cherie-Extension.zip) and extract it first.
+2. Select **Load unpacked** and choose the extracted project’s `chrome-extension/` folder, which contains `manifest.json`. The project also includes a separate packaged copy at `public/Cherie-Extension.zip`.
 3. Open a retailer's product page and use **Analyze this item** in the extension side panel. Capture and **My Finds** work separately from the app. For the experimental handoff, set the extension's **Your Chérie app link** to your own HTTPS link. This version targets the AI Studio preview. If automatic upload fails, open or save the image and upload it in the app.
 
 ## Prototype scope
